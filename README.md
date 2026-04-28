@@ -116,7 +116,7 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats-lais.vercel.app/api?username=tahir-attar&show_icons=true&theme=tokyonight&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&hide_border=true&cache_seconds=15&locale=en" alt="tahir-attar" /></p>
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
-###
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tahir-attar/tahir-attar/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tahir-attar/tahir-attar/output/pacman-contribution-graph.svg">
