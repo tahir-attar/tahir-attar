@@ -96,24 +96,20 @@
   <tr>
     <td align="center">
       <img 
-        src="https://spotify-github-profile.kittinanx.com/api/view?uid=316i6pmzth357hka67gyjciaipdy&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&bar_color=53b14f&bar_color_cover=true"
-        width="320"
+        src="https://spotify-github-profile.kittinanx.com/api/view?uid=316i6pmzth357hka67gyjciaipdy&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&bar_color=53b14f&bar_color_cover=true" width="320"
         height="170"
       />
     </td>
     <td align="center">
       <img 
-        src="https://github-readme-stats-lais.vercel.app/api/top-langs/?username=tahir-attar&layout=compact&theme=radical&title_color=e6e6e6&bg_color=00000000&text_color=39d353&hide_border=true&langs_count=5"
-        width="320"
-        height="170"
-      />
+        src="https://github-readme-stats-lais.vercel.app/api/top-langs/?username=tahir-attar&layout=compact&theme=radical&title_color=e6e6e6&bg_color=00000000&text_color=39d353&hide_border=true&langs_count=5" width="320" height="170"/>
     </td>
   </tr>
 </table>
 
 
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats-lais.vercel.app/api?username=tahir-attar&show_icons=true&theme=tokyonight&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&hide_border=true&cache_seconds=15&locale=en" alt="tahir-attar" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats-lais.vercel.app/api?username=tahir-attar&show_icons=true&theme=tokyonight&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&hide_border=true&cache_seconds=15&locale=en" alt="tahir-attar"/></p>
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
