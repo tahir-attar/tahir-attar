@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="DigiKavach">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#f0883e" stop-opacity="0.22"/></linearGradient>
+</defs>
+<rect width="900" height="130" rx="14" fill="url(#b)" stroke="#30363d"/>
+<rect x="0" y="22" width="5" height="86" rx="2.5" fill="#f0883e"/>
+<text x="60" y="46" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">DigiKavach</text>
+<text x="60" y="70" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#9da7b3">Multistage malware detection for Windows</text>
+<rect x="60" y="86" width="72" height="26" rx="13" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.45"/><text x="96.0" y="104" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">Python</text><rect x="142" y="86" width="152" height="26" rx="13" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.45"/><text x="218.0" y="104" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">Machine Learning</text><rect x="304" y="86" width="80" height="26" rx="13" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.45"/><text x="344.0" y="104" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">PySide6</text><rect x="394" y="86" width="56" height="26" rx="13" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.45"/><text x="422.0" y="104" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">YARA</text>
+<g transform="translate(815,65)">
+  <circle r="46" fill="#f0883e" fill-opacity="0.08"><animate attributeName="r" values="42;50;42" dur="4s" repeatCount="indefinite"/></circle>
+  <g><g fill="none" stroke="#f0883e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -30 L26 -20 V6 C26 22 12 32 0 38 C-12 32 -26 22 -26 6 V-20 Z"/><path d="M-10 4 L-3 12 L12 -8"/></g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/></g>
+</g>
+</svg>
