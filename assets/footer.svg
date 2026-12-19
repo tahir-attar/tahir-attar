@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Thanks for scrolling this far">
+<defs>
+  <linearGradient id="t" x1="0" x2="1" spreadMethod="reflect"><stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#c297ff"/><stop offset="1" stop-color="#58a6ff"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="900" height="110" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="450.0" y="52" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="url(#t)">Thanks for scrolling this far.</text>
+<text x="450.0" y="82" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#8b949e">$ exit 0  <tspan fill="#58a6ff">&#9608;<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</svg>
