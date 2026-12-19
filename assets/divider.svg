@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="presentation">
-<defs>
-  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset="0.5" stop-color="#58a6ff" stop-opacity="0.55"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></linearGradient>
-  <radialGradient id="g"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
-</defs>
-<rect x="0" y="11" width="900" height="2" fill="url(#l)"/>
-<circle cy="12" r="9" fill="url(#g)"><animate attributeName="cx" values="0;900;0" dur="9s" repeatCount="indefinite"/></circle>
-<circle cy="12" r="2.5" fill="#ffffff"><animate attributeName="cx" values="0;900;0" dur="9s" repeatCount="indefinite"/></circle>
-</svg>
